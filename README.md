@@ -72,8 +72,10 @@ The paper's next steps: publish the registration specification as an Application
 
 ## Licence
 
-© 2026 Ali Mizani Oskui. The paper and the files in this repository are licensed under [CC BY 4.0](LICENSE): anyone may share and adapt them for any purpose, as long as they credit Ali Mizani Oskui.
+The paper, its figures and this README are shared under [CC BY 4.0](LICENSE). You're welcome to share, translate or build on them. Please keep a short credit with them, for example:
+
+[*Bitcoin Quantum Parachute (BQP)*](https://github.com/bqp-network/bqp), version 1, by [Ali Mizani Oskui](https://alimizani.com/) and [BQP Network](https://bqp.network), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Contact
 
-Ali Mizani Oskui · ali.mizani@bqp.network · https://bqp.network
+ali.mizani@bqp.network · [bqp.network](https://bqp.network)

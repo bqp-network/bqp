@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you share or build on this work, please credit it as below."
+title: "Bitcoin Quantum Parachute (BQP)"
+version: "1.0"
+date-released: 2026-12-21
+authors:
+  - family-names: "Mizani Oskui"
+    given-names: "Ali"
+    website: "https://alimizani.com/"
+  - name: "BQP Network"
+    website: "https://bqp.network"
+license: CC-BY-4.0
+url: "https://github.com/bqp-network/bqp"
+keywords:
+  - bitcoin
+  - post-quantum-cryptography
+  - slh-dsa
+  - soft-fork
+preferred-citation:
+  type: report
+  title: "Bitcoin Quantum Parachute (BQP)"
+  version: "1.0"
+  authors:
+    - family-names: "Mizani Oskui"
+      given-names: "Ali"
+    - name: "BQP Network"
+  year: 2026
+  month: 12
+  url: "https://github.com/bqp-network/bqp"
