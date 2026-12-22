@@ -10,7 +10,7 @@ BQP is a pre-written emergency rule set for Bitcoin that stays switched off unle
 
 - PDF: [`paper/BQP-v1.0.pdf`](paper/BQP-v1.0.pdf), version 1, 21 December 2026
 - Website: https://bqp.network
-- Discussion: the Delving Bitcoin thread (the link goes here once it's up)
+- Discussion: [Delving Bitcoin](https://delvingbitcoin.org/t/bitcoin-quantum-parachute-bqp-a-dormant-emergency-plan-for-the-quantum-transition/3958)
 
 ## How it would work
 
